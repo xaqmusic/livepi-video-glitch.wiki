@@ -2,7 +2,7 @@
 
 LivePi is a **videosynth appliance**. It is a small box that plays video, warps
 it in real time, and reacts to your music — driven from MIDI, from audio, or
-from a phone in your pocket. You build the looks ahead of time in a browser,
+from a phone in your pocket. You build the scene using your own video clips or built-in generators ahead of time in a browser,
 then perform them.
 
 There is no app to install and no laptop on stage. The box serves its own
