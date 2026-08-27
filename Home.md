@@ -1,1 +1,67 @@
-Welcome to the livepi-video-glitch wiki!
+# 🌌 LivePi VideoGlitcher
+
+LivePi is a **videosynth appliance**. It is a small box that plays video, warps
+it in real time, and reacts to your music — driven from MIDI, from audio, or
+from a phone in your pocket. You build the looks ahead of time in a browser,
+then perform them.
+
+There is no app to install and no laptop on stage. The box serves its own
+interface over Wi-Fi.
+
+---
+
+### New box?
+
+Start with **[[Getting Started]]** — powering on, joining Wi-Fi, and logging in
+for the first time.
+
+### Already running?
+
+| I want to… | Go to |
+|---|---|
+| Understand shows, scenes and layers | [[Shows and Scenes]] |
+| Load my own video | [[Clips]] |
+| Make things look wrong on purpose | [[Effects and Generators]] |
+| React to my music, or map a controller | [[MIDI and Audio]] |
+| Run a set | [[Live Performance]] |
+| Change how the box behaves | [[Settings]] |
+| Fix something | [[Troubleshooting]] |
+
+---
+
+## The shape of it
+
+Four ideas, and everything else is detail:
+
+**A clip** is a video or still image you have uploaded to the box.
+
+**A layer** shows one clip, one still, or one *generator* (plasma, fire,
+starfield — patterns the box draws itself). A layer has its own effects: scale
+and position, kaleidoscope, fracture, trails, colour.
+
+**A scene** is a stack of layers composited together, plus scene-wide *post*
+effects — static, scan lines, screen curve — that hit the finished image.
+
+**A show** is an ordered list of scenes. You move through it with a footswitch,
+a MIDI key, a phone, or the button on the box.
+
+Anything with a slider can be driven by **MIDI or audio** instead of by hand.
+That is where a show stops being a video player and starts being an instrument.
+
+---
+
+## Two ways to drive it
+
+**Edit mode** — a laptop or tablet. Build shows, arrange layers, dial in
+effects, map controllers.
+
+**Live mode** — a phone. Deliberately sparse: what scene you are on, big Back
+and Next buttons, a couple of large sliders. Designed for a dark stage.
+
+---
+
+## What it runs on
+
+A Raspberry Pi 4 or Pi 5. The box adapts to whichever it is, so **a show built
+on one plays on the other** — a Pi 5 simply has more headroom before you reach
+the limits described in [[Clips]].
