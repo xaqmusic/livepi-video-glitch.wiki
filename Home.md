@@ -10,8 +10,7 @@ then perform them.  LivePi + Projector = Custom Light Show!
 There is no app to install and no laptop on stage. The box serves its own
 interface over Wi-Fi.
 
-<img width="360" alt="livepi" src="https://github.com/user-attachments/assets/d7c63679-8934-48ed-ae00-7e49115b492f" /> <img width="360" height="180" alt="livepi-potato-pic" src="https://github.com/user-attachments/assets/0bb491a6-ea16-4b13-b8d8-f564861b379b" />
-<img width="360" alt="image" src="https://github.com/user-attachments/assets/00e7bd32-4024-4f60-b7ba-c831f2e71a22" />
+<img width="360" alt="livepi" src="https://github.com/user-attachments/assets/d7c63679-8934-48ed-ae00-7e49115b492f" /><img width="360" height="150" alt="livepi-potato-pic" src="https://github.com/user-attachments/assets/0bb491a6-ea16-4b13-b8d8-f564861b379b" /><img width="360" alt="image" src="https://github.com/user-attachments/assets/00e7bd32-4024-4f60-b7ba-c831f2e71a22" />
 
 The hardware is based on a Raspberry Pi 4 or 5.  Only 2gb ram is needed and a decent SD card to hold your video clips.  A method for MIDI and audio input is required for creating reactive scenes so a [Blokas Pisound](https://blokas.io/pisound/) hat or USB audio and MIDI device can be used.
 
