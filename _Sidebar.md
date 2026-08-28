@@ -3,6 +3,7 @@
 **Start here**
 - [[Home]]
 - [[Getting Started]]
+- [[Downloads]]
 - [[Flashing an Image]]
 
 **Building a show**
