@@ -1,4 +1,5 @@
 # Getting Started
+[Learn how to flash your SD card here](https://github.com/xaqmusic/livepi-video-glitch/wiki/Flashing-an-Image)
 
 What happens the first time you power on a LivePi box, and how to reach it.
 
