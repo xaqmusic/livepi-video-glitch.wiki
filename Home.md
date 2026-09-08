@@ -1,9 +1,8 @@
 # 🌌 LivePi Video Synth Glitcher Kiosk Funtime!
 
-LivePi is a **videosynth appliance**. It is a small box that plays video, warps
+LivePi is a **videosynth appliance**. 
 
-
-it in real time, and reacts to your music — driven from MIDI, from audio, or
+It is a small box that plays video, warps it in real time, and reacts to your music — driven from MIDI, from audio, or
 from a phone in your pocket. You build the scene using your own video clips or built-in generators ahead of time in a browser,
 then perform them.  LivePi + Projector = Custom Light Show!
 
